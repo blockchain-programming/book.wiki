@@ -296,3 +296,52 @@ Falseはゼロもしくは負のゼロまたは空の配列で、Trueはそれ�
 |x3 x4 x1 x2
 |スタックのトップ2つのアイテムのペアを入れ替えます。
 |}
+
+=== スプライス ===
+
+スクリプト内に以下のdisabledとマークされたopcodeが現れると、スクリプトは中断して失敗する必要があります。
+
+{| class="wikitable" 
+|-
+!ワード
+!Opcode
+!Hex
+!入力
+!出力
+!定義
+|-
+|OP_CAT
+|126
+|0x7e
+|x1 x2
+|out
+|style="background:#D97171;"|2つの文字列を連結します。 ''disabled.''
+|-
+|OP_SUBSTR
+|127
+|0x7f
+|in begin size
+|out
+|style="background:#D97171;"|選択された文字列を返します。 ''disabled.''
+|-
+|OP_LEFT
+|128
+|0x80
+|in size
+|out
+|style="background:#D97171;"|文字列内の指定されたポイントから左の文字のみを保持します。 ''disabled.''
+|-
+|OP_RIGHT
+|129
+|0x81
+|in size
+|out
+|style="background:#D97171;"|文字列内の指定されたポイントから右の文字のみを保持します。 ''disabled.''
+|-
+|OP_SIZE
+|130
+|0x82
+|in
+|in size
+|スタックのトップの要素の文字列の長さをスタックにプッシュします（スタックのアイテムをポップすることなく）。
+|}
